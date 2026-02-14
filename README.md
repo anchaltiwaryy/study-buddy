@@ -127,3 +127,5 @@ Personal Productivity & Routine Optimization Engine built with React, featuring 
 ## License
 
 This project is open for learning, portfolio use, and personal customization.
+
+<!-- Last updated: Feb 2026 -->
